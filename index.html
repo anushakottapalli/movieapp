@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="movie.css" />
+
+</head>
+
+<body>
+    <div class="header">
+        <nav class="nov">
+            <p class="logo">
+                Movie<span>Fire<span>
+            </p>
+
+            <i class="fa fa-bars" id="menu"></i>
+
+            <ul id="menu-box">
+                <div class="marker"></div>
+                <li>main</li>
+                <li>schedlues</li>
+                <li>tickets</li>
+                <li>news</li>
+                <li>contact</li>
+                <li><b>sign out</b></li>
+            </ul>
+
+        </nav>
+
+        <div class="popular-movie-slider">
+
+            <img src="https://image.tmdb.org/t/p/original/vDdFxksDMkUJjZXd00OKJfwXKre.jpg" class="poster">
+
+            <div class="popular-movie-slider-content">
+                <p class="release">2025</p>
+                <h2 class="movie-name">Avatar-3</h2>
+                <ul class="category">
+                    <p>Science fiction</p>
+                    <li>drama</li>
+                    <li>action</li>
+                </ul>
+                <p class="desc">The Avatar Collection tells the story of the world of Pandora, inhabited by the
+                    indigenous humanoids,
+                    the Na'vi. The main protagonist, Jake Sully (Sam Worthington), is sent to Pandora as an avatar—a
+                    hybrid of human
+                    and Na'vi. During his mission, Jake discovers the beauty and complexity of the Na'vi world and forms
+                    a deep connection
+                    with the planet's inhabitants. The collection focuses on the conflict between humans and the Na'vi
+                    and the struggle to save the world of Pandora.</p>
+
+                <div class="movie-info">
+                    <i class="fa fa-clock-o"> &nbsp;&nbsp;&nbsp;<span>164 min.</span></i>
+                    <i class="fa fa-volume-up"> &nbsp;&nbsp;&nbsp;<span>Subtitles</span></i>
+                    <i class="fa fa-circle"> &nbsp;&nbsp;&nbsp;<span>Imdb: <b>9.1/10</b></span></i>
+                </div>
+
+                <div class="movie-btns">
+                    <button><i class="fa fa-play"></i> &nbsp; Watch trailer</button>
+                    <button class="read-more"><i class="fa fa-circle"></i> <i class="fa fa-circle"></i> <i
+                            class="fa fa-circle"></i>&nbsp; Read more</button>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <!---slider--->
+    <section>
+
+        <div class="movie-ticket-book">
+            <div class="choose-date">
+                <p class="heading">
+                    choose date:
+                </p>
+                <div class="wrapper">
+                    <div class="carousel owlCarousel">
+
+                        <div class="card card-1">
+                            <p>JUN 1t</p>
+                            <p>MON</p>
+                        </div>
+                        <div class="card card-2">
+                            <p>JUN 2nd</p>
+                            <p>TUE</p>
+                        </div>
+                        <div class="card card-3">
+                            <p>JUN 3nd</p>
+                            <p>wed</p>
+                        </div>
+                        <div class="card card-4">
+                            <p>JUN 4nd</p>
+                            <p>thu</p>
+                        </div>
+                    </div>
+                    <div class="marker"></div>
+                </div>
+            </div>
+            <div class="choose-time">
+                <p class="heading">
+                    avalible times:
+                </p>
+                <div class="wrapper">
+                    <div class="carousel owlCarousel">
+
+                        <div class="card card-1">
+                            <p>3D</p>
+                            <p>14:45</p>
+                        </div>
+                        <div class="card card-2">
+                            <p>3D</p>
+                            <p>11:45</p>
+                        </div>
+                        <div class="card card-3">
+                            <p>2D</p>
+                            <p>12:15</p>
+                        </div>
+                        <div class="card card-4">
+                            <p>3D</p>
+                            <p>13:00</p>
+                        </div>
+                    </div>
+                    <div class="marker"></div>
+                </div>
+            </div>
+            <button>Buy ticket</button>
+        </div>
+        <!---movie-ticket-book-->
+
+
+        <div class="filter-search-box">
+
+            <div class="filters-box">
+
+                <div class="all-filters filters">
+                    All formats <i class="fa fa-angle-down"></i>
+                </div>
+
+                <div class="date-filters filters">
+                    By Date <i class="fa fa-angle-down"></i>
+                </div>
+
+                <div class="category-filters filters">
+                    By category <i class="fa fa-angle-down"></i>
+                </div>
+
+                <div class="category-filters filters">
+                    Coming soon
+                </div>
+
+            </div>
+
+            <div class="search-filters">
+                <input type="text" placeholder="Search by name...">
+                <i class="fa fa-search"></i>
+            </div>
+
+            <div class="search-bar">
+                <div class="bar"></div>
+            </div>
+
+        </div>
+        <!----filter-search-box---->
+
+
+        <div class="movie-card-section">
+
+            <div class="card">
+                <img
+                    src="https://tse3.mm.bing.net/th/id/OIP.lDj1ixifUep-W92bcixf-wHaKf?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+
+                <div class="card-content">
+                    <p class="movie-name">
+                        Akanda-2 (2025)
+                    </p>
+
+                    <div class="movie-info">
+                        <p class="time">11:30 <span>14:45<span class="d3">3D</span> 16:05<span
+                                    class="d3">3D</span></span> 18:40 21:00 23:15</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img
+                    src="https://tse4.mm.bing.net/th/id/OIP.yWRSz9H8htkrbL9DTB4M9gHaKT?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+
+                <div class="card-content">
+                    <p class="movie-name">
+                        War-2 (2025)
+                    </p>
+
+                    <div class="movie-info">
+                        <p class="time">11:30 <span>14:45 16:05</span> 18:40 21:00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img
+                    src="https://m.media-amazon.com/images/M/MV5BNjRiNTA3YjAtN2EwMS00YWIyLWI1YTEtMTVjOTBmYzMzM2NlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg">
+
+                <div class="card-content">
+                    <p class="movie-name">
+                        Coolie (2025)
+                    </p>
+
+                    <div class="movie-info">
+                        <p class="time">11:30<span class="d3">3D</span> <span>14:45 16:05<span
+                                    class="d3">3D</span></span> 18:40 21:00 23:15</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img
+                    src="https://m.media-amazon.com/images/M/MV5BMTNhODJjZGEtZDdlMS00OTVhLTgwZmUtY2Q1YTU3ZTZjZGVlXkEyXkFqcGc@._V1_.jpg">
+
+                <div class="card-content">
+                    <p class="movie-name">
+                        Og (2025)
+                    </p>
+
+                    <div class="movie-info">
+                        <p class="time"><span>11:30 16:05<span class="d3">3D</span></span> 18:40 21:00 23:15</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/77/30/5c/77305ca409da4092224c42e9eb79da39.jpg">
+
+                <div class="card-content">
+                    <p class="movie-name">
+                        Avengers:The Kang Dynasty (2025)
+                    </p>
+
+                    <div class="movie-info">
+                        <p class="time">11:30 <span>14:45<span class="d3">3D</span> 16:05<span
+                                    class="d3">3D</span></span> 18:40 21:00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://files.idyllic.app/files/static/3445847">
+
+                <div class="card-content">
+                    <p class="movie-name">
+                        Iron Man-4 (2025)
+                    </p>
+
+                    <div class="movie-info">
+                        <p class="time">11:30 <span>14:45 16:05</span> 18:40 21:00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img
+                    src="https://th.bing.com/th/id/R.c4eea50b858b8eddd5453d2eac015031?rik=JvQQ0hT8ORUOUQ&riu=http%3a%2f%2fus.freshnews87.com%2fwp-content%2fuploads%2f2024%2f11%2f467977372_562347676734263_2852364107764558906_n.jpg&ehk=EiVvoKR7w9gfPKHUJeee0AXMeJFxDmmHK7UuMarC7I8%3d&risl=&pid=ImgRaw&r=0">
+
+                <div class="card-content">
+                    <p class="movie-name">
+                        Aquaman-3 (2025)
+                    </p>
+
+                    <div class="movie-info">
+                        <p class="time">11:30<span class="d3">3D</span> <span>14:45 16:05<span
+                                    class="d3">3D</span></span> 18:40 21:00 23:15</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://wallpapercave.com/wp/wp13798705.jpg">
+
+                <div class="card-content">
+                    <p class="movie-name">
+                        The Fantastic Four (2025)
+                    </p>
+
+                    <div class="movie-info">
+                        <p class="time"><span>11:30 16:05<span class="d3">3D</span></span> 18:40 21:00 23:15</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!---movie-card--->
+
+        <div class="show">
+            <div class="show-bar">
+                <div class="bar"></div>
+            </div>
+            <button>Show more</button>
+        </div>
+        <!---bar--->
+
+
+    </section>
+
+    <footer>
+
+        <div class="logo-box">
+            <p class="logo">
+                Movie<span>Fire</span>
+            </p>
+            <p><i class="fa fa-copyright"></i> 2024-2025, Sri Moviefire.com</p>
+        </div>
+
+        <ul>
+            <li>main</li>
+            <li>schedlues</li>
+            <li>tickets</li>
+            <li>news</li>
+            <li>contact</li>
+        </ul>
+
+
+        <div class="socail-box">
+            <a href="https://www.facebook.com/"><i class="fa fa-facebook-f" ></i></a>
+            <i class="fa fa-twitter"></i>
+            <i class="fa fa-instagram"></i>
+        </div>
+
+    </footer>
+    <script src="movie.js"></script>
+</body>
+
+</html>
